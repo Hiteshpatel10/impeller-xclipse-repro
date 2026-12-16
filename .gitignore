@@ -1,0 +1,8 @@
+.dart_tool/
+build/
+.idea/
+*.iml
+android/.gradle/
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+.flutter-plugins-dependencies
