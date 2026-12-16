@@ -2,7 +2,7 @@
 
 We see the latency side of this on a phone, with a single `saveLayer` per frame: **raster stalls of 30–60 ms inside `Canvas::saveLayer`** on Samsung Xclipse 920 (Galaxy S23 FE, SM-S711B, Exynos 2200), during plain list scrolling. `ReclaimResources` / `DestroyImage` (40–70 ms) on another thread overlap the stalls. The same app on Skia, or on Impeller with a Mali-G68 phone, is smooth.
 
-Minimal repro (a `CustomScrollView` of cards plus one `Opacity(0.9)` overlay), plus a script that prints raster-thread and `saveLayer` times: <REPRO_LINK>
+Minimal repro (a `CustomScrollView` of cards plus one `Opacity(0.9)` overlay), plus a script that prints raster-thread and `saveLayer` times: https://github.com/Hiteshpatel10/impeller-xclipse-repro
 
 Warm app, 3 down + 3 up swipes, profile mode, 120 Hz, Flutter 3.44.9 stable:
 
